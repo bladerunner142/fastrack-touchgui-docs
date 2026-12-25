@@ -1,0 +1,22 @@
+# Local private artifacts — NEVER commit to GitHub
+private_local/
+*.apk
+*.aab
+*.zip
+*.log
+*.log.last
+*.cfa
+*.cfa.curf
+btsnoop*
+btsnooz*
+fastrack_src/
+*_src/
+
+# Separate git repository (push TouchGUI driver changes from inside Gadgetbridge/ to your own fork)
+Gadgetbridge/
+
+# Signing keys / secrets / OS junk
+*.jks
+*.keystore
+.DS_Store
+Thumbs.db
